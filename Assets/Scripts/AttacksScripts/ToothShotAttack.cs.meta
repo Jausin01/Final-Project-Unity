@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: dba5759e3a8a390478abe8772155b0dc
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - toothPrefab: {fileID: 6898803616887959942, guid: b964372ded24f12499bb99d9711afe81, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 1462ff13a63a4784cbd653175647a8bb
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - spikePrefab: {fileID: 7242009765036108975, guid: 1c526578e90210f47b6076bdec67392e, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
